@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi — LACI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><div class="logo">L</div><div class="nama">L<b>A</b>CI</div></header>
+
+  <h1>Kebijakan Privasi</h1>
+  <p class="pudar">Berlaku sejak 1 Desember 2026</p>
+
+  <p>Kebijakan ini menjelaskan data apa yang diproses aplikasi LACI (Smart POS kasir &amp; pembukuan toko) untuk Android dan bagaimana data itu digunakan.</p>
+
+  <h2>1. Data usaha tersimpan di perangkat Anda</h2>
+  <p>Semua data yang Anda masukkan ke LACI — produk, transaksi, pelanggan, pemasok, pengguna, pembukuan — disimpan di database pada tablet Anda. Pengembang LACI <strong>tidak memiliki server</strong> yang menerima, menyimpan, atau melihat data usaha Anda.</p>
+
+  <h2>2. Backup ke Google Drive (opsional)</h2>
+  <ul>
+    <li>Jika Anda menyambungkan akun Google di menu <em>Backup cloud</em>, LACI mengunggah salinan file database ke folder <em>LACI Backup</em> di <strong>Google Drive akun Anda sendiri</strong>, saat Anda menekan "Backup sekarang" atau sesuai jadwal yang Anda pilih.</li>
+    <li>LACI hanya meminta izin Google <code>https://www.googleapis.com/auth/drive.file</code>. Dengan izin ini LACI <strong>hanya dapat melihat, membuat, dan menghapus file yang dibuat oleh LACI</strong>; LACI tidak dapat membaca file lain di Google Drive Anda.</li>
+    <li>Akses ke Drive digunakan semata-mata untuk: membuat folder backup, mengunggah backup, menampilkan daftar backup, menghapus backup lama sesuai jumlah simpanan yang Anda pilih, dan mengunduh backup ketika Anda memilih memulihkan database.</li>
+    <li>Alamat email akun Google yang Anda sambungkan disimpan di tablet Anda untuk keperluan backup tersebut, dan tidak dikirim ke pengembang.</li>
+    <li>Data dari Google tidak dijual, tidak dibagikan kepada pihak ketiga, tidak digunakan untuk iklan, dan tidak digunakan untuk melatih model AI/ML.</li>
+  </ul>
+  <p>Penggunaan dan pemindahan informasi yang diterima dari Google API oleh LACI mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk persyaratan Limited Use.</p>
+
+  <h2>3. Sinkron ke Odoo (opsional)</h2>
+  <p>Jika Anda menghubungkan LACI ke server Odoo, data transaksi dikirim ke alamat server Odoo yang <strong>Anda sendiri</strong> isi. Pengembang LACI tidak menerima data tersebut.</p>
+
+  <p>Struk, laporan, atau permintaan aktivasi modul yang Anda kirim lewat WhatsApp dibuka di aplikasi WhatsApp ke nomor yang Anda pilih; pengiriman selalu atas tindakan Anda sendiri.</p>
+
+  <h2>4. Izin perangkat</h2>
+  <p>LACI menggunakan izin internet (backup &amp; sinkron) dan Bluetooth (printer struk/label). LACI tidak mengumpulkan lokasi, kontak, maupun data iklan.</p>
+
+  <h2>5. Kendali Anda</h2>
+  <ul>
+    <li>Memutuskan akun Google: menu <em>Backup cloud → Putuskan</em>. Backup otomatis berhenti.</li>
+    <li>Mencabut izin LACI sepenuhnya: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Menghapus backup: hapus file di folder <em>LACI Backup</em> di Google Drive Anda kapan saja.</li>
+    <li>Menghapus semua data di tablet: hapus data aplikasi atau copot pemasangan LACI.</li>
+  </ul>
+
+  <h2>6. Perubahan</h2>
+  <p>Kebijakan ini dapat diperbarui; tanggal berlaku di atas akan ikut diubah.</p>
+
+  <nav><a href="index.html">Beranda LACI</a></nav>
+
+  <section class="en" id="english">
+    <h2>English summary</h2>
+    <p>All business data entered in LACI is stored on your device; the developer runs no server that receives it. If you connect your Google account, LACI uploads copies of its database file to a "LACI Backup" folder in <strong>your own Google Drive</strong>, on demand or on your chosen schedule. LACI requests only the <code>drive.file</code> scope, so it can access only files it created, and uses that access solely to create the backup folder, upload, list, rotate, and download (for restore) its own backups. Your Google account email is stored only on your device. Google user data is not sold, shared with third parties, used for advertising, or used to train AI/ML models. LACI's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. You can disconnect in the app, revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and delete backups from your Drive at any time.</p>
+  </section>
+</main>
+</body>
+</html>
